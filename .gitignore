@@ -1,0 +1,18 @@
+# Secrets — never commit
+.env
+*cookie*
+*.cookies.txt
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Your content (generated / personal)
+audio/
+carousels/
+posts/
+sites/
+inbox/
+
+# OS
+.DS_Store
